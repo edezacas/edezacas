@@ -1,16 +1,11 @@
-<h2 align="center">Hey, I’m Edu 👋</h2>
-<p align="center"><em>aka Leunar' Da Vinc' del Llobregat</em></p>
+![Hey, I’m Edu.](header.svg)
 
-I write software in Barcelona. I like digging into how things work and figuring out how much code I can get away with deleting.
+<sub><i>aka Leunar' Da Vinc' del Llobregat</i></sub>
 
-I use AI coding agents in my day-to-day work. In [**ai-factory**](https://github.com/edezacas/ai-factory), I share the skills I use to clarify requirements, write tests and review code.
+I’m a software engineer based in Barcelona. Before I write any code, I like to see how people solve the problem today. I’ve learned a lot by getting that part wrong.
 
-<p align="center">
-  <code>PHP</code> <code>Symfony</code> <code>TypeScript</code> <code>Angular</code> <code>MySQL</code> <code>AWS</code>
-</p>
+I use AI coding agents every day. In [**ai-factory**](https://github.com/edezacas/ai-factory), I share the skills I use to clarify requirements, write tests and review code.
 
-<p align="center">
-  <a href="https://dev.to/edezacas">DEV</a> ·
-  <a href="https://x.com/edezacas">X</a> ·
-  <a href="mailto:edezacas@gmail.com">Email</a>
-</p>
+`PHP` `Symfony` `TypeScript` `Angular` `MySQL` `AWS`
+
+<sub><a href="https://x.com/edezacas">X</a>　·　<a href="https://dev.to/edezacas">DEV</a>　·　<a href="mailto:edezacas@gmail.com">Email</a></sub>
