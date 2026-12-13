@@ -3,7 +3,7 @@
 
 I write software in Barcelona. I like digging into how things work and figuring out how much code I can get away with deleting.
 
-Lately I’ve been experimenting with AI coding agents. I keep the skills I use every day in [**ai-factory**](https://github.com/edezacas/ai-factory) and test which ones I can drop as the models improve.
+I use AI coding agents in my day-to-day work. In [**ai-factory**](https://github.com/edezacas/ai-factory), I share the skills I use to clarify requirements, write tests and review code.
 
 <p align="center">
   <code>PHP</code> <code>Symfony</code> <code>TypeScript</code> <code>Angular</code> <code>MySQL</code> <code>AWS</code>
