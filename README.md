@@ -8,4 +8,4 @@ I work with AI coding agents daily and share how I use them in [**ai-factory**](
 
 `PHP` `Symfony` `TypeScript` `Angular` `MySQL` `AWS`
 
-<sub><a href="https://x.com/edezacas">X</a>　·　<a href="https://dev.to/edezacas">DEV</a>　·　<a href="mailto:edezacas@gmail.com">Email</a></sub>
+<sub><a href="https://x.com/edezacas">X</a>　·　<a href="https://dev.to/edezacas">DEV</a>　·　<a href="https://www.linkedin.com/in/eduarddeza/">LinkedIn</a>　·　<a href="mailto:edezacas@gmail.com">Email</a></sub>
