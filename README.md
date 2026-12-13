@@ -2,9 +2,11 @@
 
 <sub><i>aka Leunar' Da Vinc' del Llobregat</i></sub>
 
-I’m a software engineer based in Barcelona. I like to understand the problem first, then write code that’s easy to read and easy to change.
+I’m a software engineer based in Barcelona.
 
-I use AI coding agents every day. In [**ai-factory**](https://github.com/edezacas/ai-factory), I share the skills I use to clarify requirements, write tests and review code.
+I care about understanding the problem and writing software that’s easy to change and only as complex as it needs to be.
+
+I work with AI coding agents daily and share how I use them in [**ai-factory**](https://github.com/edezacas/ai-factory).
 
 `PHP` `Symfony` `TypeScript` `Angular` `MySQL` `AWS`
 
