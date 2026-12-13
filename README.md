@@ -1,6 +1,4 @@
-![Hey, I’m Edu.](header.svg)
-
-<sub><i>aka Leunar' Da Vinc' del Llobregat</i></sub>
+![Hey, I’m Edu. aka Leunar' Da Vinc' del Llobregat](header.svg)
 
 I’m a software engineer based in Barcelona.
 
