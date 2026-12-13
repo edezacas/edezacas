@@ -3,38 +3,11 @@
     svg { color: #191b1e; } rect { fill: #f5f5f4 }
     @media (prefers-color-scheme: dark) { svg { color: #f5f5f4; } rect { fill: #16191d } }
     @media (prefers-reduced-motion: no-preference) {
-      #waves { animation: drift 9s ease-in-out infinite alternate }
-      @keyframes drift { to { transform: translateX(-22px) } }
+      #cursor { animation: pulse 2.4s ease-in-out infinite }
+      @keyframes pulse { 50% { opacity: .15 } }
     }
   </style>
   <rect width="820" height="164"/>
   <text x="34" y="103" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="68" letter-spacing="-3" fill="currentColor">Hey, I’m Edu.</text>
-  <g id="waves" fill="none" stroke="currentColor" stroke-width="1.25" opacity=".8">
-    <path d="M470 121 C590 106 640 -165 865 130"/>
-    <path d="M470 121 C590 100 640 -149 865 125"/>
-    <path d="M470 121 C590 94 640 -133 865 120"/>
-    <path d="M470 121 C590 88 640 -117 865 115"/>
-    <path d="M470 121 C590 82 640 -101 865 110"/>
-    <path d="M470 121 C590 76 640 -85 865 105"/>
-    <path d="M470 121 C590 70 640 -69 865 100"/>
-    <path d="M470 121 C590 64 640 -53 865 95"/>
-    <path d="M470 121 C590 58 640 -37 865 90"/>
-    <path d="M470 121 C590 52 640 -21 865 85"/>
-    <path d="M470 121 C590 46 640 -5 865 80"/>
-    <path d="M470 121 C590 40 640 11 865 75"/>
-    <path d="M470 121 C590 34 640 27 865 70"/>
-    <path d="M470 121 C590 28 640 43 865 65"/>
-    <path d="M470 121 C590 22 640 59 865 60"/>
-    <path d="M470 121 C590 16 640 75 865 55"/>
-    <path d="M470 121 C590 10 640 91 865 50"/>
-    <path d="M470 121 C590 4 640 107 865 45"/>
-    <path d="M470 121 C590 -2 640 123 865 40"/>
-    <path d="M470 121 C590 -8 640 139 865 35"/>
-    <path d="M470 121 C590 -14 640 155 865 30"/>
-    <path d="M470 121 C590 -20 640 171 865 25"/>
-    <path d="M470 121 C590 -26 640 187 865 20"/>
-    <path d="M470 121 C590 -32 640 203 865 15"/>
-    <path d="M470 121 C590 -38 640 219 865 10"/>
-    <path d="M470 121 C590 -44 640 235 865 5"/>
-  </g>
+  <path id="cursor" d="M430 52v60" stroke="currentColor" stroke-width="4"/>
 </svg>
