@@ -2,7 +2,7 @@
 
 <sub><i>aka Leunar' Da Vinc' del Llobregat</i></sub>
 
-I’m a software engineer based in Barcelona. Before I write any code, I like to see how people solve the problem today. I’ve learned a lot by getting that part wrong.
+I’m a software engineer based in Barcelona. I like to understand the problem first, then write code that’s easy to read and easy to change.
 
 I use AI coding agents every day. In [**ai-factory**](https://github.com/edezacas/ai-factory), I share the skills I use to clarify requirements, write tests and review code.
 
