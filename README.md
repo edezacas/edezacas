@@ -1,15 +1,16 @@
-## Hi, I’m Edu 👋
+<h2 align="center">Hey, I’m Edu 👋</h2>
+<p align="center"><em>aka Leunar' Da Vinc' del Llobregat</em></p>
 
-*aka Leunar' Da Vinc' del Llobregat*
+I write software in Barcelona. I like digging into how things work and figuring out how much code I can get away with deleting.
 
-I’m a software engineer and co-founder based in Barcelona. I like working where code meets business. Before I start coding, I like to see how people get the job done today.
+Lately I’ve been experimenting with AI coding agents. I keep the skills I use every day in [**ai-factory**](https://github.com/edezacas/ai-factory) and test which ones I can drop as the models improve.
 
-These days I build and run **Bluplat** and **Bluteca**, two SaaS products for real estate agencies and financial brokers.
+<p align="center">
+  <code>PHP</code> <code>Symfony</code> <code>TypeScript</code> <code>Angular</code> <code>MySQL</code> <code>AWS</code>
+</p>
 
-I also share the skills I use with AI coding agents in [ai-factory](https://github.com/edezacas/ai-factory).
-
-**My usual stack** · PHP (Symfony) · TypeScript (Angular) · MySQL · AWS
-
----
-
-[Email](mailto:edezacas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/eduarddeza/) · [X](https://x.com/edezacas) · [DEV](https://dev.to/edezacas)
+<p align="center">
+  <a href="https://dev.to/edezacas">DEV</a> ·
+  <a href="https://x.com/edezacas">X</a> ·
+  <a href="mailto:edezacas@gmail.com">Email</a>
+</p>
